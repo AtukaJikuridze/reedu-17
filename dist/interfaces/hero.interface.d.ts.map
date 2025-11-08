@@ -1,0 +1,1 @@
+{"version":3,"file":"hero.interface.d.ts","sourceRoot":"","sources":["../../interfaces/hero.interface.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,KAAK;IACpB,IAAI,EAAE,MAAM,CAAC;IACb,GAAG,EAAE,MAAM,CAAC;CACb;AACD,MAAM,WAAW,UAAW,SAAQ,KAAK;IACvC,KAAK,EAAE,MAAM,CAAC;IACd,KAAK,CAAC,EAAE,MAAM,CAAC;CAChB"}
